@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>电池回收</title>
+    {% load static %}
+    <style>
+        body {
+            background-image: url("{% static 'tenmanapp/003.jpeg' %}");
+            background-size: cover; 
+            background-repeat: no-repeat;
+            background-position: center;
+            background-attachment: fixed; 
+            margin: 0; 
+            font-family: Arial, sans-serif; 
+        }
+		h1 {
+			margin-top: 15vw;
+            text-align: center;
+            color: rgb(0, 0, 0);
+		    } 
+        h2 {
+			margin-top: 55vw;
+            text-align: center;
+            color: rgb(0, 0, 0);
+		    } 
+        .bq0 {
+            position: relative;
+            border-radius: 4vw; 
+            background-color: rgb(255, 255, 0); 
+            padding: 2vw; 
+            color: rgb(0, 0, 0);
+            margin-left:35vw;
+            top: 5vw;
+            font-size: 6vw; 
+            text-decoration: none;
+        }
+        .bq1 {
+            position: relative;
+            border-radius: 4vw; 
+            background-color: rgb(255, 255, 0); 
+            padding: 2vw; 
+            color: rgb(0, 0, 0);
+            margin-left:28vw;
+            top: 10vw;
+            font-size: 10vw; 
+            text-decoration: none;
+        }
+        .bq2 {
+            position: relative;
+            border-radius: 4vw; 
+            background-color: rgb(255, 255, 0); 
+            padding: 2vw; 
+            color: rgb(0, 0, 0);
+            margin-left:28vw;
+            top: 20vw;
+            font-size: 10vw; 
+            text-decoration: none;
+        }
+        .bq3 {
+            position: relative;
+            border-radius: 4vw; 
+            background-color: rgb(255, 255, 0); 
+            padding: 2vw; 
+            color: rgb(0, 0, 0);
+            margin-left:28vw;
+            top: 30vw;
+            font-size: 10vw; 
+            text-decoration: none;
+        }
+        .bq4 {
+            position: relative;
+            border-radius: 4vw; 
+            background-color: rgb(255, 255, 0); 
+            padding: 2vw; 
+            color: rgb(0, 0, 0);
+            margin-left:28vw;
+            top: 40vw;
+            font-size: 10vw; 
+            text-decoration: none;
+        }
+        .bq5 {
+            position: relative;
+            border-radius: 4vw; 
+            background-color: rgb(255, 255, 0); 
+            padding: 2vw; 
+            color: rgb(0, 0, 0);
+            margin-left:28vw;
+            top: 5vw;
+            font-size: 10vw; 
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <a href="/tenman/ht_yonghu" class="bq0">用户中心</a>
+    <h1>请选择您要回收的电池</h1>
+    <a href="/tenman/ht_xuanze_wancheng_1" class="bq1">一号电池</a>
+    <a href="/tenman/ht_xuanze_wancheng_5" class="bq2">五号电池</a>
+    <a href="/tenman/ht_xuanze_wancheng_7" class="bq3">七号电池</a>
+    <a href="/tenman/ht_xuanze_wancheng_n" class="bq4">纽扣电池</a>
+    <h2>管理员操作</h2>
+    <a href="/tenman/ht_mima" class="bq5">回收电池</a>
+</body>
+</html>

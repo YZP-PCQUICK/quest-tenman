@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>电池回收完成</title>
+    {% load static %}
+    <style>
+        body {
+            background-image: url("{% static 'tenmanapp/003.jpeg' %}");
+            background-size: cover; 
+            background-repeat: no-repeat;
+            background-position: center;
+            background-attachment: fixed; 
+            margin: 0; 
+            font-family: Arial, sans-serif; 
+        }
+		h1 {
+			margin-top: 20vw;
+            text-align: center;
+            color: rgb(0, 0, 0);
+		}
+        .bq {
+            position: relative;
+            border-radius: 4vw; 
+            background-color: rgb(255, 255, 0); 
+            padding: 2vw; 
+            color: rgb(0, 0, 0);
+            margin-left:38vw;
+            top: 40vw;
+            font-size: 10vw; 
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <h1>账号已经存在</h1>
+    <a href="/tenman/ht_zhuce" class="bq">确定</a>
+</body>
+</html>

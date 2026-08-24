@@ -1,0 +1,31 @@
+from django.urls import path
+from . import views
+
+urlpatterns = [
+    path('ht_mima/', views.ht_mima, name='ht_mima'),
+    path('ht_mima_chenggong/', views.ht_mima_chenggong, name='ht_mima_chenggong'),
+    path('ht_mima_fanhui/', views.ht_mima_fanhui, name='ht_mima_fanhui'),
+    path('ht_mima_wancheng/', views.ht_mima_wancheng, name='ht_mima_wancheng'),
+    path('ht_mm/', views.ht_mm, name='ht_mm'),
+    path('ht_xuanze/', views.ht_xuanze, name='ht_xuanze'),
+    path('ht_xuanze_ganxie_1/', views.ht_xuanze_ganxie_1, name='ht_xuanze_ganxie_1'),
+    path('ht_xuanze_ganxie_5/', views.ht_xuanze_ganxie_5, name='ht_xuanze_ganxie_5'),
+    path('ht_xuanze_ganxie_7/', views.ht_xuanze_ganxie_7, name='ht_xuanze_ganxie_7'),
+    path('ht_xuanze_ganxie_n/', views.ht_xuanze_ganxie_n, name='ht_xuanze_ganxie_n'),
+    path('ht_xuanze_wancheng_1/', views.ht_xuanze_wancheng_1, name='ht_xuanze_wancheng_1'),
+    path('ht_xuanze_wancheng_5/', views.ht_xuanze_wancheng_5, name='ht_xuanze_wancheng_5'),
+    path('ht_xuanze_wancheng_7/', views.ht_xuanze_wancheng_7, name='ht_xuanze_wancheng_7'),
+    path('ht_xuanze_wancheng_n/', views.ht_xuanze_wancheng_n, name='ht_xuanze_wancheng_n'),
+    path('ht_xuanze_yiman/', views.ht_xuanze_yiman, name='ht_xuanze_yiman'),
+    path('ht_xuanze_shuju_1/', views.ht_xuanze_shuju_1, name='ht_xuanze_shuju_1'),
+    path('ht_xuanze_shuju_5/', views.ht_xuanze_shuju_5, name='ht_xuanze_shuju_5'),
+    path('ht_xuanze_shuju_7/', views.ht_xuanze_shuju_7, name='ht_xuanze_shuju_7'),
+    path('ht_xuanze_shuju_n/', views.ht_xuanze_shuju_n, name='ht_xuanze_shuju_n'),
+    path('ht_yonghu/', views.ht_yonghu, name='ht_yonghu'),
+    path('ht_shuju/', views.ht_shuju, name='ht_shuju'),
+    path('ht_zhuce/', views.ht_zhuce, name='ht_zhuce'),
+    path('ht_zhuce_chenggong/', views.ht_zhuce_chenggong, name='ht_zhuce_chenggong'),
+    path('ht_zhuce_cunzai/', views.ht_zhuce_cunzai, name='ht_zhuce_cunzai'),
+    path('ht_yonghu_wu/', views.ht_yonghu_wu, name='ht_yonghu_wu'),
+    path('ht_zhuce_feifa/', views.ht_zhuce_feifa, name='ht_zhuce_feifa'),
+]

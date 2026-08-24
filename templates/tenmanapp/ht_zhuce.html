@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>感谢您对保护环境做出的贡献</title>
+    {% load static %}
+    <style>
+        body {
+            background-image: url("{% static 'tenmanapp/003.jpeg' %}");
+            background-size: cover; 
+            background-repeat: no-repeat;
+            background-position: center;
+            background-attachment: fixed; 
+            margin: 0; 
+            font-family: Arial, sans-serif; 
+        }
+		h1 {
+			margin-top: 10vw;
+            text-align: center;
+            color: rgb(0, 0, 0);
+		    } 
+        h2 {
+			margin-top: 10vw;
+            text-align: center;
+            color: rgb(0, 0, 0);
+		    } 
+        input[type='text']{
+            margin-top: 20px;
+            border-radius: 20px;
+            margin-left: 22%;
+            border: none;
+            color: rgb(2, 72, 96);
+            font-size: 5vw; 
+        }
+        input[type='submit']{
+            position: relative;
+            border-radius: 4vw; 
+            background-color: rgb(255, 255, 0); 
+            padding: 2vw; 
+            color: rgb(0, 0, 0);
+            margin-left: 38vw;
+            top: 20vw;
+            font-size: 10vw; 
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <h1>注册账号</h1>
+    <h2>输入本人手机号</h2>
+    <form method="post" action="{% url 'ht_zhuce' %}">
+        {% csrf_token %}
+        <input type="text" autocapitalize="on" name="number" required><br>
+        <input type="submit" value="确定">
+    </form>
+</body>
+</html>
