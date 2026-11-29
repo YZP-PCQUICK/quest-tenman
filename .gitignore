@@ -1,0 +1,28 @@
+# ===== 本地私有配置（含数据库密码/密钥，绝不提交）=====
+config.local.json
+*.local.json
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# ===== 数据库文件 =====
+*.sqlite3
+db.sqlite3
+
+# ===== 静态文件收集目录 =====
+staticfiles/
+media/
+
+# ===== 日志与临时 =====
+*.log
+*.tmp
+
+# ===== 编辑器/系统 =====
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

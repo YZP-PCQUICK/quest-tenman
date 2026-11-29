@@ -11,17 +11,42 @@ https://docs.djangoproject.com/en/4.2/ref/settings/
 """
 
 from pathlib import Path
+import json
 import os
 
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
 BASE_DIR = Path(__file__).resolve().parent.parent
 
 
+# ---------- 本地私有配置 ----------
+# 密钥、数据库密码不放代码里。
+# 优先级：环境变量 TENMAN_<KEY> > config.local.json > 默认值
+# config.local.json 已被 .gitignore 忽略。
+def _load_local_config():
+    p = Path(os.environ.get("TENMAN_CONFIG") or (BASE_DIR / "config.local.json"))
+    if p.is_file():
+        try:
+            return json.loads(p.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            pass
+    return {}
+
+
+_LOCAL = _load_local_config()
+
+
+def _cfg(key, default=""):
+    env_key = "TENMAN_" + key.upper()
+    if env_key in os.environ:
+        return os.environ[env_key]
+    return _LOCAL.get(key, default)
+
+
 # Quick-start development settings - unsuitable for production
 # See https://docs.djangoproject.com/en/4.2/howto/deployment/checklist/
 
 # SECURITY WARNING: keep the secret key used in production secret!
-SECRET_KEY = "CHANGE_ME_SECRET_KEY"
+SECRET_KEY = _cfg("secret_key", "django-insecure-dev-only-change-me")
 
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
@@ -78,11 +103,11 @@ WSGI_APPLICATION = "tenmanweb.wsgi.application"
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.mysql',
-        'NAME': 'tenman',#选择数据库的名,请确认你的mysql中有这个库
-        'USER': 'root',
-        'PASSWORD': 'CHANGE_ME_DB_PASSWORD',
-        'HOST': 'localhost',
-        'PORT': '3306',
+        'NAME': _cfg("db_name", "tenman"),
+        'USER': _cfg("db_user", "root"),
+        'PASSWORD': _cfg("db_password", ""),
+        'HOST': _cfg("db_host", "localhost"),
+        'PORT': _cfg("db_port", "3306"),
         }
 }
 
